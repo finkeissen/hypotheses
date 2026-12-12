@@ -120,6 +120,7 @@ Lifecycle states are preserved rather than erased.
 ## Interfaces
 
 - Research Program → defines admissible forms of claims
+- MMS → governs admissible transitions and STOP for claims
 - Hypotheses → express directed, falsifiable statements
 - Matrix → records structural stabilization of hypotheses
 - Predictions → operationalize consequences and tests
