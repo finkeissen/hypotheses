@@ -1,5 +1,8 @@
 # HYPOTHESES Repository
 
+> **Finkeissen Research Program — Step 4: Hypotheses.** Versioned, falsifiable hypotheses derived from the epistemic core, as a bridge to the knowledge matrix.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [matrix](https://github.com/finkeissen/matrix) · Next: [predictions](https://github.com/finkeissen/predictions)
+
 Versioned, referencable, **empirically or logically decidable** hypotheses  
 as a bridge between the epistemic core and the structured knowledge matrix.
 
@@ -30,7 +33,7 @@ Current layer ordering:
 Flow: Kernel → Hypotheses → Matrix → Instantiations  
 Feedback: spiral model with explicit lifecycle & admissibility rules
 
-→ Full documentation: [ARCHITECTURE.md](../research-program/blob/main/ARCHITECTURE.md) (or in the profile README)
+→ Full documentation: [ARCHITECTURE.md](https://github.com/finkeissen/research-program/blob/main/2.ARCHITECTURE.md) (or in the profile README)
 
 ## Principles
 
@@ -44,7 +47,7 @@ Feedback: spiral model with explicit lifecycle & admissibility rules
 - Hypotheses must **not** contain implicit ontological assumptions not explicitly permitted in the core  
 - All hypotheses must be **admissible** (no illegitimate transfers, no categorical errors)
 
-→ Detailed lifecycle rules: [HYPOTHESES-LIFECYCLE.md](../research-program/blob/main/HYPOTHESES-LIFECYCLE.md)
+→ Detailed lifecycle rules: [HYPOTHESES-LIFECYCLE.md](https://github.com/finkeissen/research-program/blob/main/HYPOTHESIS_LIFECYCLE.md)
 
 ## Folder structure (current)
 
