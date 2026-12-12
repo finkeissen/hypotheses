@@ -1,15 +1,29 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite it as below."
-title: "Hypotheses: falsifiable claims layer within the epistemic architecture"
+title: "Hypotheses: the falsifiable claims layer of the epistemic architecture"
+message: "If you use this work, please cite it using the metadata below."
 type: dataset
 authors:
   - family-names: Finkeissen
     given-names: Ekkehard
-version: "0.1.0"
-license: "LicenseRef-all-rights-reserved"
-repository-code: "https://github.com/finkeissen/hypotheses"
-abstract: "Falsifiable claims derived from the research program, formulated so that evidence can confirm or refute them."
+    website: "https://finkeissen.github.io/"
+abstract: >-
+  Falsifiable claims derived from the research program, each formulated
+  so that evidence can confirm or refute it. The layer connects the
+  theory of the research program with verifiable predictions and the
+  audit mechanisms of the knowledge matrix.
 keywords:
   - epistemology
   - falsifiability
   - audit
+  - philosophy-of-science
+license: LicenseRef-all-rights-reserved
+version: "0.1.0"
+date-released: "2026-12-12"
+repository-code: "https://github.com/finkeissen/hypotheses"
+identifiers:
+  - type: url
+    value: "https://github.com/finkeissen/research-program"
+    description: theory layer
+  - type: url
+    value: "https://github.com/finkeissen/predictions"
+    description: verifiable projection layer
