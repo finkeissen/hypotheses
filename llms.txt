@@ -1,0 +1,13 @@
+# Hypotheses
+
+> Falsifiable claims layer within the epistemic architecture: claims
+> formulated so that evidence can confirm or refute them. Connects the
+> research program (theory) with predictions (verification).
+
+Machine notes: each claim carries its verification path. Related
+repositories: research-program (theory), predictions (verification),
+matrix (structure).
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
